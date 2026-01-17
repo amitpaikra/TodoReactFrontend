@@ -44,6 +44,9 @@ function App() {
 
   return (
     <div className="app">
+      {/* <header className="app-header">
+        <h1 className="app-logo">TodoApplication</h1>
+      </header> */}
       <h2>📝 Todo App</h2>
 
       <div className="input-row">
@@ -88,6 +91,17 @@ function App() {
         </li>
       ))}
     </ul>
+
+    {/* Watermark */}
+    <a
+      href="https://linkedin.com/in/amitpaikra"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="watermark"
+    >
+      🔗 Amit Paikra
+    </a>
+
 
     </div>
   );
